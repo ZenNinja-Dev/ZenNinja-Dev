@@ -1,7 +1,7 @@
 # Hey, I'm Jakub 👋
 **AI Automation Engineer** | AI Agents | Enterprise Automation | Cloud & AI
 
-I build production AI systems — AI agents, business workflows, integrations and monitoring platforms that turn manual ops work into reliable, self-running systems. From enterprise M365/Azure automation to fully local, self-hosted agent stacks. Idea to production in days, not months.
+I build production AI systems — AI agents, business workflows, integrations and monitoring platforms that turn manual ops work into reliable, self-running systems. From enterprise M365/Azure automation to fully local, self-hosted agent stacks.
 
 ---
 
@@ -21,4 +21,16 @@ I build production AI systems — AI agents, business workflows, integrations an
 
 ---
 
-*Always shipping. Open to connecting with people building AI agents, automation and AI-powered operations.*
+## Projects
+
+| Project | What it shows |
+|---|---|
+| [incident-copilot](https://github.com/ZenNinja-Dev/incident-copilot) | Local observability stack (FastAPI, Prometheus, Grafana) with a LangGraph + Ollama agent that triages incidents: severity, root cause across the dependency graph, remediation. |
+| [audience-reconciliation](https://github.com/ZenNinja-Dev/audience-reconciliation) | Deterministic reconciliation engine with an LLM in a bounded validation role, covered by tests and evals. |
+| [azure-monitoring-hub](https://github.com/ZenNinja-Dev/azure-monitoring-hub) | Reusable Azure-native monitoring hub: shared dashboard, per-system workbook template, signal-over-noise alerting, multi-environment deployment as code. |
+
+---
+
+[Portfolio](https://zenninja-dev.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/jakub-lazov%C3%BD-045554150/)
+
+*Open to connecting with people building AI agents, automation and AI-powered operations.*
